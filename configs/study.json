@@ -1,0 +1,1 @@
+{"version":"H3.1","seed":21,"pca":12,"neighbors":3,"bootstrap":2000,"site":1,"controls":4,"unit":"µM","epochs":8,"encoder_width":64,"fold":"compound","batch":"Week","fusion":"equal L2 blocks"}

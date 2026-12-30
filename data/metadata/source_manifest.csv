@@ -1,0 +1,9 @@
+file,url,utc,bytes,sha256
+source.html,https://bbbc.broadinstitute.org/BBBC021,2026-12-28T07:30:00.476041+00:00,52137,2d0aaebf6986d638bb92220ec35e9b266247ca4732d3e60dce6910a31adecaad
+BBBC021_v1_image.csv,https://data.broadinstitute.org/bbbc/BBBC021/BBBC021_v1_image.csv,2026-12-28T07:30:27.481503+00:00,3965784,7fd8a9363970548736a03eba3e14bd2b737c967f0e0fdf436bc91004676f50e7
+BBBC021_v1_compound.csv,https://data.broadinstitute.org/bbbc/BBBC021/BBBC021_v1_compound.csv,2026-12-28T07:30:12.309696+00:00,8179,e4b6868ea77eb1cef67cfe75dd792a2074ffde609c79d69c42deec131b1b88ec
+BBBC021_v1_moa.csv,https://data.broadinstitute.org/bbbc/BBBC021/BBBC021_v1_moa.csv,2026-12-28T07:30:11.965669+00:00,4404,cddb6c6b72c043fd25f3a41d84624d4817927a1d76fe87dc829674181dd62719
+analysis.cppipe,https://data.broadinstitute.org/bbbc/BBBC021/analysis.cppipe,2026-12-28T07:30:27.849656+00:00,27805,94ffa3d4dabccc9205e2ef012b9bbf5fcc98cd97649ff5c1fb183f3a89279f2a
+illum.cppipe,https://data.broadinstitute.org/bbbc/BBBC021/illum.cppipe,2026-12-28T07:30:28.199974+00:00,12654,6cc6a40dd02fb5328602ffe00e4a5e1e674425b5572f07801797d3587745d57a
+idr.csv,https://raw.githubusercontent.com/IDR/idr-metadata/HEAD/idr0035-caie-drugresponse/screenA/idr0035-screenA-annotation.csv,2026-12-28T07:33:33.328788+00:00,713912,57735f8906a349c40d545f879aa990f9ae278f86d6c714565b4a8726ab928b6c
+Data_S2_database.zip,https://pubs.broadinstitute.org/ljosa_jbiomolscreen_2013/Data_S2_database.zip,2026-12-29T13:12:25.772481+00:00,790103738,7c2b15d3786f8cea281d5d836824279831b5d1de997776a46765d2df156cf47b
